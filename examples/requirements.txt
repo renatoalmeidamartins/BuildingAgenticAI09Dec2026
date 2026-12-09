@@ -1,1 +1,4 @@
 strands-agents
+langchain 
+langchain-aws
+strands-agents[web-fetch]

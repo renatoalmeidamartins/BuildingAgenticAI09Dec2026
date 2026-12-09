@@ -16,6 +16,8 @@ result = agent.invoke(
 print(result["messages"][-1].content_blocks)
 print("\n---------------------------------------\n")
 print(result)
+print("\n---------------------------------------\n")
+print("\n---------------------------------------\n")
 
 prompt = "How is everything?"
 

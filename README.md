@@ -13,6 +13,7 @@
 - [Aentcore overview](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html), look at the picture showing its components
 - Agentic frameworks
     - Strands
+        - [Strands vended tools](https://strandsagents.com/docs/user-guide/sdk/tools/vended-tools/)
         - [Strands Agents SDK: A technical deep dive into agent architectures and observability](https://aws.amazon.com/blogs/machine-learning/strands-agents-sdk-a-technical-deep-dive-into-agent-architectures-and-observability/)
         - [Introducing Strands Agents, an Open Source AI Agents SDK](https://aws.amazon.com/blogs/opensource/introducing-strands-agents-an-open-source-ai-agents-sdk/)
         - [Strands](https://strandsagents.com/)
