@@ -1,6 +1,7 @@
 # BuildingAgenticAI09Dec2026
 ## Labs, survey and course materials 
 - [Labs and course materials](https://us-east-1.student.classrooms.aws.training/class/ilt%23wGaJ3zQKr5kw3crdojDAMg)
+- Survey to be filled in [myclass](https://myclass.skillbuider.aws). The class must appear in the " past classes" section, and there you will see the button to the "Evaluation survey"
 ## Content links
 - ReAct: Synergizing Reasoning and Acting in Language Models: [blog](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/), and [research paper](https://arxiv.org/pdf/2210.03629)
 - [What is agentic ai?](https://aws.amazon.com/what-is/agentic-ai/)
@@ -60,3 +61,5 @@
     - [Built-in prompts for the multiple memory processing strategies](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/built-in-strategies.html)
     - Using [short-term memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/using-memory-short-term.html) is based on create, list, delete and get events (raw memory records)
     - Using [long-term memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/long-term-memory-long-term.html) involves retrieving memory records
+    - [Hooks events on Strands](https://strandsagents.com/docs/user-guide/sdk/agents/hooks-events/)
+    - [Fine-grained access control on memory resources](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-gateway-fgac.html)
