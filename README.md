@@ -11,3 +11,27 @@
 - [Agents that transact: Introducing Amazon Bedrock AgentCore payments, built with Coinbase and Stripe](https://aws.amazon.com/blogs/machine-learning/agents-that-transact-introducing-amazon-bedrock-agentcore-payments-built-with-coinbase-and-stripe/)
 - [The future of managing agents at scale: AWS Agent Registry now in preview](https://aws.amazon.com/blogs/machine-learning/the-future-of-managing-agents-at-scale-aws-agent-registry-now-in-preview/)
 - [Aentcore overview](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html), look at the picture showing its components
+- Agentic frameworks
+    - Strands
+        - [Strands Agents SDK: A technical deep dive into agent architectures and observability](https://aws.amazon.com/blogs/machine-learning/strands-agents-sdk-a-technical-deep-dive-into-agent-architectures-and-observability/)
+        - [Introducing Strands Agents, an Open Source AI Agents SDK](https://aws.amazon.com/blogs/opensource/introducing-strands-agents-an-open-source-ai-agents-sdk/)
+        - [Strands](https://strandsagents.com/)
+    - [Crewai quick start](https://docs.crewai.com/v1.15.50/en/quickstart)
+    - Langchain / LangGraph
+        - [Agents](https://docs.langchain.com/oss/python/langchain/agents)
+        - [Available integrations](https://docs.langchain.com/oss/python/integrations/providers/overview)
+        - [Building a LangGraph Agent from Scratch](https://towardsdatascience.com/building-a-langgraph-agent-from-scratch/)
+    - [Llama Index quickstart](https://developers.llamaindex.ai/python/framework/getting_started/starter_example/)
+    - [Google ADK](https://adk.dev/get-started/python/)
+    - [Microsft agent Framework](https://learn.microsoft.com/en-us/agent-framework/get-started/)
+- [Run agents securely and efficiently with the next generation AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/)
+- [The new AgentCore runtime: Elastic, optimized, and consistently fast starts](https://aws.amazon.com/blogs/machine-learning/the-new-agentcore-runtime-elastic-optimized-and-consistently-fast-starts/)
+- [Introducing agent quality optimization in AgentCore, now in preview](https://aws.amazon.com/blogs/machine-learning/introducing-agent-quality-optimization-in-agentcore-now-in-preview/)
+- [AgentCore A/B testing](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/ab-testing.html)
+- [Announcing 30-minute timeout for on-demand AWS Lambda Event Functions](https://aws.amazon.com/blogs/compute/announcing-30-minute-timeout-for-on-demand-aws-lambda-event-functions/)
+- [Introducing AWS Lambda Managed Instances: Serverless simplicity with EC2 flexibility](https://aws.amazon.com/blogs/aws/introducing-aws-lambda-managed-instances-serverless-simplicity-with-ec2-flexibility/)
+- [Runtime instances: persistent compute for production AI agents on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/aws/runtime-instances-persistent-compute-for-production-ai-agents-on-amazon-bedrock-agentcore/)
+- [Get started with Amazon Bedrock AgentCore Runtime direct code deployment](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-get-started-code-deploy.html), pay attention to the "container vs direct code deployment" 
+- Agentcore "developer experience" 
+    - [Agentcore CLI](https://github.com/aws/agentcore-cli)
+    - **DEPRECATED** [Agentcore Starter toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
